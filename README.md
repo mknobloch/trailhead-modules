@@ -20,6 +20,7 @@ Sandbox for hands-on work from Salesforce Trailhead certification maintenance mo
 | Spring '25 | Administrator Cert Maintenance | `spring25Admin` | [Link](https://trailhead.salesforce.com/content/learn/modules/administrator-certification-maintenance-spring-25) |
 | 2026 | Quick Start: Apex Coding for Admins | `apexCodingForAdmins` | [Link](https://trailhead.salesforce.com/content/learn/projects/quick-start-apex-coding-for-admins) |
 | Winter '26 | Platform App Builder Cert Maintenance | `winter26AppBuilder` | [Link](https://trailhead.salesforce.com/content/learn/modules/platform-app-builder-certification-maintenance-winter-26) |
+| Winter '26 | Platform Developer I Cert Maintenance | `w26PlatformDev` | [Link](https://trailhead.salesforce.com/content/learn/modules/platform-developer-certification-maintenance-winter-26) |
 
 *Retired = module removed from Trailhead after the maintenance window closed.*
 
