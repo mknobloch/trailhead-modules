@@ -1,0 +1,6 @@
+{
+  "orderedBy": [
+    { "fieldApiName": "Status", "isAscending": true },
+    { "fieldApiName": "Priority", "isAscending": false }
+  ]
+}
